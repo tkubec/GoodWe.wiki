@@ -11,4 +11,5 @@ On success, the invertor responses with it's IP address (as a text string) follo
 
 A more reliable way to access the inverter may be  to access it directly by it's IP address assigned to it by a DHCP server.
 
+## Details
 - [[AA55 protocol description|AA55-protocol]]
