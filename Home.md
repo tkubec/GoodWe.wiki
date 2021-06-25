@@ -1,4 +1,3 @@
-# GoodWe Invertor Communication 
 The invertors communicate via UDP protocol, by default running on port `8899`. They use a native 'AA55' protocol and (some models) ModBus protocol. ET invertors support both protocols, some invertors may not support both of them.
 
 This documentation is based on  experiments and various sources (see below). Thus it is incomplete and may contain errors.
@@ -13,4 +12,4 @@ A more reliable way to access the inverter may be  to access it directly by it's
 
 ## Details
 - [[AA55 protocol description|AA55-protocol]]
-- [[Modbus protocol description|ModBus]]
+- [[Modbus protocol description|ModBus-protocol]]
