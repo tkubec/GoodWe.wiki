@@ -23,9 +23,9 @@ The response format is the same, but the source and target is swapped and the fu
 If the response is not sent within 1 - 2 seconds, it was either lost (it happens in approx 1% cases) or the request was not recognized.
 
 ## Known commands
-The supported commands for various invertors are described otherwhere, e.g.: http://yamasun.com.tw/upload/F_20170313191367UrC8jo.PDF.
+The supported commands for various inverters are described elsewhere, e.g.: http://yamasun.com.tw/upload/F_20170313191367UrC8jo.PDF.
 
-Probably all invertors support the invertor system info command, using control code `1` and function code `2`.
+Probably all inverters support the inverter system info command, using control code `1` and function code `2`.
 
 The response for the system info request is:
 
