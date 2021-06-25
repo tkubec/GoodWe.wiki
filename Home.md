@@ -13,3 +13,5 @@ A more reliable way to access the inverter may be  to access it directly by it's
 ## Details
 - [[AA55 protocol description|AA55-protocol]]
 - [[Modbus protocol description|ModBus-protocol]]
+- [[ET Series Registers|ET-Series-Registers]]
+- [DT Series Registers](https://github.com/MiG-41/Modbus-GoodWe-DT) (Other project)
