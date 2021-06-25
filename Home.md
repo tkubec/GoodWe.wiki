@@ -13,3 +13,4 @@ A more reliable way to access the inverter may be  to access it directly by it's
 
 ## Details
 - [[AA55 protocol description|AA55-protocol]]
+- [[Modbus protocol description|ModBus]]
