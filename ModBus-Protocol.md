@@ -1,4 +1,4 @@
-The communication is based on the [ModBus](https://en.wikipedia.org/wiki/Modbus) protocol. Unfortunately, the register mapping differs among invertor models.
+The communication is based on the [ModBus](https://en.wikipedia.org/wiki/Modbus) protocol. Unfortunately, the register mapping differs among inverter models.
 
 ## Request
 Every message is wrapped  in the following envelope:
@@ -11,7 +11,7 @@ Every message is wrapped  in the following envelope:
 | (n +1) (n + 2) | 16 bit CRC checksum of the entire envelope (without CRC itself) |
 
 ## Response
-The response from the invertor uses the same envelope as thhe request, preceded by bytes `0xAA` `0x55`.
+The response from the inverter uses the same envelope as the request, preceded by bytes `0xAA` `0x55`.
 
 If the response is not sent within 1 - 2 seconds, it was either lost (it happens in approx 1% cases) or the request was not recognized.
 
