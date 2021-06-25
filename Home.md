@@ -10,3 +10,5 @@ An invertor in the local network can be discovered by a UDP broadcast to address
 On success, the invertor responses with it's IP address (as a text string) followed by it's WiFi AP name.
 
 A more reliable way to access the inverter may be  to access it directly by it's IP address assigned to it by a DHCP server.
+
+- [[AA55 protocol description|AA55-protocol]]
