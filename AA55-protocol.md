@@ -1,5 +1,4 @@
-# AA55 protocol
-## Request format
+# Request format
 
 | Byte          | Value                       |
 | ------------- | --------------------------- |
@@ -17,7 +16,7 @@ E.g. :
 
      `0xAA 0x55 0xC0 0x7F 0x01 0x02 0x00 0x02 0x41`
 
-## Response 
+# Response 
 
 The response format is the same, but the source and target is swapped and the function code is incremented by 128.
 
