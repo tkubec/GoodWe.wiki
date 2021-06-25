@@ -1,6 +1,5 @@
-# ModBus protocol
-
-Every message (either request or response) is sent in the following envelope:
+## Request
+Every message is wrapped  in the following envelope:
 
 | Byte           | Value                                                           |
 | -------------- | --------------------------------------------------------------- |
@@ -9,14 +8,13 @@ Every message (either request or response) is sent in the following envelope:
 | 2 ...  n       | message  itself                                                 |
 | (n +1) (n + 2) | 16 bit CRC checksum of the entire envelope (without CRC itself) |
 
-In case of response from the invertor, the envelope is preceded by bytes `0xAA` `0x55`.
+## Response
+The response from the invertor uses the same envelope as thhe request, preceded by bytes `0xAA` `0x55`.
 
-The inverter accepts these function codes: 
-- 3 - read multiple registers
-- 6 - write single register
-- 9 - write multiple registers
+If the response is not sent within 1 - 2 seconds, it was either lost (it happens in approx 1% cases) or the request was not recognized.
 
-**CRC algorithm**:
+
+## CRC algorithm
 
      static UInt16 CalculateCrc(byte[] buf, int len)
         {
@@ -41,16 +39,23 @@ The inverter accepts these function codes:
             return crc;
         }
 
-If response is not sent within 1 - 2 seconds, it was either lost (it happens in approx 1% cases) or the request was not recognized.
 
-## Request 3 message - read multiple registers
+## Known commands
+The inverter accepts these function codes: 
+- 3 - read multiple registers
+- 6 - write single register
+- 9 - write multiple registers
+
+### Read multiple registers (function code 3)
+
+Request message:
 
 | Byte  | Value                                                     |
 | ----- | --------------------------------------------------------- |
 | 0 - 1 | first requested modbus register address (16bit MSB first) |
 | 2 - 3 | count of registers to read  (16bit MSB first)             |
 
-On success the inverter sends the response. In case of a full success, the returned function code in the envelope is 3, otherwise greater then 128 (e.g. 0x83]
+In case of a full success, the returned function code in the envelope is 3, otherwise greater then 128 (e.g. 0x83]
 
 The message in the response:
 
