@@ -1,3 +1,5 @@
+The communication is based on the [ModBus](https://en.wikipedia.org/wiki/Modbus) protocol. Unfortunately, the register mapping differs among invertor models.
+
 ## Request
 Every message is wrapped  in the following envelope:
 
